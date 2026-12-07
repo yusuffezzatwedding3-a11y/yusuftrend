@@ -1,0 +1,10 @@
+{
+  "killSwitch": {
+    "googleTrendsRss": false,
+    "wikipedia": false,
+    "hackerNews": false,
+    "gdelt": true,
+    "youtube": true
+  },
+  "notes": "true = source disabled. gdelt and youtube are disabled in this build: gdelt per-country probe was rate limited (HTTP 429) and youtube needs an API key that has not been approved."
+}
