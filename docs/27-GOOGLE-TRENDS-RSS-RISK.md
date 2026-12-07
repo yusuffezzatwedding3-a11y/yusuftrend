@@ -1,0 +1,6 @@
+# Google Trends "Trending now" RSS: risks before relying on it
+Facts verified in Phase 2: all 32 geos returned HTTP 200 with 10 local items; robots.txt blocks only /explore (https://trends.google.com/robots.txt). Not found: any terms page for the feed, any stability promise, any redisplay permission. Items carry only an approximate traffic bucket with no documented period.
+Risks: 1) unofficial, can change format or stop without notice; 2) rights to redisplay unknown; 3) rate limiting or blocking if polled hard or from shared CI IPs; 4) only 10 items per geo, no language field, no history; 5) bucket values are coarse.
+Mitigations in place: label "unofficial feed" with link, titles and links only, kill switch in config.json, throttled collector, source failure shown on the Sources page, nothing else depends on it.
+Official alternative: Google Trends API (alpha), https://developers.google.com/search/apis/trends . Access needs a Google account application, not done. Fallbacks: Wikipedia pageviews and GDELT (both permitted, but weaker for per-country search trends).
+Recommendation: keep it local and labeled until the user decides. Decision needed: accept the risk for a public launch, or wait for the API.
