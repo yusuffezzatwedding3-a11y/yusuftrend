@@ -1,0 +1,27 @@
+
+> yusuftrend@0.1.0-local test
+> tsx tests/filters.test.ts
+
+PASS 01 country OR within group (SA or US) 
+PASS 02 country exclude (EG) removes B and C 
+PASS 03 region MENA includes SA/EG items, not US or GB 
+PASS 04 quick group GCC 
+PASS 05 AND between groups (SA + traffic>=10000) 
+PASS 06 items without country evidence never match a country include 
+PASS 07 platform exclude (google_trends_rss) 
+PASS 08 platform shared vs single 
+PASS 09 unconnected platform selected returns 0 results (no fake data) 
+PASS 10 category include and exclude 
+PASS 11 time preset 6h relative to last update (ref 23:27Z) 
+PASS 12 day-resolution item overlaps range by day; custom range with timezone 
+PASS 13 Arabic normalization merges alef variants, keeps ta marbuta distinct 
+PASS 14 exact vs partial 
+PASS 15 exclude keywords (Arabic comma and Latin comma) 
+PASS 16 compare countries SA vs EG: shared=C, unique SA=A, unique EG=B 
+PASS 17 saved filter round trip and tolerant to old versions 
+PASS 18 sorting is stable and null scores sort last; empty result is empty array 
+PASS 19 related suggestions come only from real terms 
+PASS 20 real data: Saudi+Egypt shared items exist and all contain both 
+PASS 21 safeUrl blocks javascript:/data: links and keeps http(s) 
+
+21/21 passed
