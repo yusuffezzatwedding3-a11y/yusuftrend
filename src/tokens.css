@@ -1,0 +1,11 @@
+/* Design tokens. logo.* = measured from the supplied logo (approximate, JPEG). ui.* = proposed UI tokens. Logo colors are never altered. */
+:root {
+  --logo-blue: #018BE4; --logo-blue-deep: #0249E0; --logo-violet: #7023EE; --logo-arrow: #7221D7; --logo-word-trend: #570EA6; --logo-word-yusuf: #01163E;
+  --helper-blue: #0B7ED8; --helper-purple: #6D3BD8;
+  --alert-orange: #FAC168; /* alerts and warnings only */
+  --ui-bg: #060B1A; --ui-card: #0E1730; --ui-border: #1B2A52; --ui-text: #E6ECFF; --ui-muted: #9AA8D0;
+  --ui-link: #018BE4; --ui-violet-text: #A78BFA;
+}
+html:not(.dark) {
+  --ui-bg: #F5F7FF; --ui-card: #FFFFFF; --ui-border: #D7DDF2; --ui-text: #0B1230; --ui-muted: #4A5678; --ui-link: #0B7ED8; --ui-violet-text: #6D3BD8;
+}
